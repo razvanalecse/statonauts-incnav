@@ -28,7 +28,7 @@ The source of truth for every v2.2 figure is `data/team4/analysis/v2/rezultate_v
 **Where to start:**
 - Taking over the project: read [`docs/echipa/FOR_COLLEAGUE_EN.md`](docs/echipa/FOR_COLLEAGUE_EN.md) (Romanian: [`docs/echipa/PENTRU_COLEG.md`](docs/echipa/PENTRU_COLEG.md)).
 - Human validation: [`docs/echipa/HUMAN_TASKS_START_HERE_EN.md`](docs/echipa/HUMAN_TASKS_START_HERE_EN.md) and [`docs/echipa/START_HERE_HUMAN_VALIDATION_EN.md`](docs/echipa/START_HERE_HUMAN_VALIDATION_EN.md). The annotation lab starts with `bash run_annotation.sh`.
-- For the jury: [`CODEBOOK.md`](data/team4/deliverables/CODEBOOK.md), [`FINAL_SCORING_MATRIX.md`](data/team4/deliverables/FINAL_SCORING_MATRIX.md), [`JURY_DEFENCE.md`](data/team4/deliverables/JURY_DEFENCE.md), [`POINT_LOSS_REGISTER.md`](data/team4/deliverables/POINT_LOSS_REGISTER.md), [`REPRODUCIBILITY_REPORT.md`](data/team4/deliverables/REPRODUCIBILITY_REPORT.md).
+- For the jury: [`6_BIBLIOGRAPHY.md`](data/team4/deliverables/6_BIBLIOGRAPHY.md) (every source cited), [`CODEBOOK.md`](data/team4/deliverables/CODEBOOK.md), [`FINAL_SCORING_MATRIX.md`](data/team4/deliverables/FINAL_SCORING_MATRIX.md), [`JURY_DEFENCE.md`](data/team4/deliverables/JURY_DEFENCE.md), [`POINT_LOSS_REGISTER.md`](data/team4/deliverables/POINT_LOSS_REGISTER.md), [`REPRODUCIBILITY_REPORT.md`](data/team4/deliverables/REPRODUCIBILITY_REPORT.md).
 - International pilot (Bulgaria, Poland): [`pages/pilot.html`](pages/pilot.html) and [`PILOT_INTERNATIONAL.md`](data/team4/deliverables/PILOT_INTERNATIONAL.md).
 
 ## Running the app

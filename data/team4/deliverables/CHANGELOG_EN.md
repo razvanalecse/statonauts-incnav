@@ -2,6 +2,10 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 47.2, after the source check of 3 December, the human check of 6 December and the full human adjudication of 8–9 December 2026.*
 
+## 2026-12-10 · Bibliography; codebook brought up to v2.2 (no score changed)
+- New `6_BIBLIOGRAPHY.md` (Romanian: `ro/6_BIBLIOGRAFIE.md`), printed as `submission/Statonauts_Bibliography.pdf`: organiser materials, EGRISS standards, comparative indices, legal acts, statistical methods, and the data sources for Romania, the reference channels and Bulgaria and Poland. Only works cited in the documents are listed.
+- The Romanian codebook described method v1; it now matches the English one (v2.2, Romania 47.2). The English codebook's file paths, double-counting rule and task V size (108 items) corrected.
+
 ## 2026-12-10 · Final review: inconsistencies fixed, one font in every PDF (no score changed)
 - Each submitted document was read against the adjudicated codes and the results file. Fixed: the replication guide's worked examples (D5 66.7, D7 80.0, not 58.3 and 70.0), the full analysis's D5 population code (partial) and IGI site stability (stable after retry), the Sobol shares by country (0.81 Romania, 0.75 Poland; for Bulgaria the unknown codes, 0.74) and the rank of the choice of statistics (third, about 6%), the bonus count of AMIF claims with a source (1 of 8), and the dates (adjudication 8–9 Dec; access errors at the first download, 23–24 Nov). Romanian versions fixed the same way.
 - Every PDF is printed through `print.html` in one face (Times New Roman; Consolas for code); the card and the rationale stay on one page; the process figure uses the document face; the complete project book is rebuilt. `data/provenance.json` updated for the five edited documents.
