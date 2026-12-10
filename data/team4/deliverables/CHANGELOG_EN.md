@@ -2,6 +2,9 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 47.2, after the source check of 3 December, the human check of 6 December and the full human adjudication of 8–9 December 2026.*
 
+## 2026-12-10 · Consultation on the choice of statistics stated (no score changed)
+- The six core statistics and the indicators were chosen in close consultation with the two University of Bucharest professors who also adjudicated the codes (Marian Necula, formerly at INS, and Viorel Mihăilă). Stated in the dimension card, the methodological rationale, the 3-page pilot report and the full analysis; the recommendation that an EGRISS or UNHCR statistician review the selection stays. PDFs rebuilt.
+
 ## 2026-12-10 · Disaggregation floor for “very high”; D6 and disability boundaries stated (no score changed)
 - The mean of the three indicators is compensatory: open, timely, documented totals with no breakdowns scored 83.3, “very high”. EGRISS treats breakdowns as essential, so “very high” now also needs D4 ≥ 25; below that the band is “high”. The floor changes the band only, never the score, and changes no band of Romania (47.2, low), Bulgaria (55.0, high) or Poland (74.1, high).
 - Implemented in `score_coding_sheet_v2.py` and `assets/js/team4-sheet-scorer.js` (the browser scorer), with a new test in `tests/test_score_coding_sheet_v2.py`; `profiluri_ancora.py` rerun (the 83.3 profile is now “high”).

@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-10 · Consultarea profesorilor la alegerea statisticilor, menționată (niciun scor schimbat)
+- Cele șase statistici și indicatorii au fost aleși în strânsă consultare cu cei doi profesori de la Universitatea din București care au adjudecat și codurile (Marian Necula, fost la INS, și Viorel Mihăilă). Menționat în fișă, justificare, raportul pilot de 3 pagini și analiza completă; recomandarea ca selecția să fie revizuită de un statistician EGRISS sau UNHCR rămâne. PDF-uri regenerate.
+
 ## 2026-12-10 · Prag de defalcare pentru „very high”; granițele D6 și dizabilității explicate (niciun scor schimbat)
 - Media celor trei indicatori e compensatorie: totaluri deschise, la timp și documentate, fără defalcări, dădeau 83,3, „very high”. Pentru EGRISS defalcările sunt esențiale, deci „very high” cere acum și D4 ≥ 25; altfel banda e „high”. Pragul schimbă doar banda, niciodată scorul, și nu schimbă banda României (47,2, low), Bulgariei (55,0, high) sau Poloniei (74,1, high).
 - Implementat în `score_coding_sheet_v2.py` și `assets/js/team4-sheet-scorer.js`, cu test nou; `profiluri_ancora.py` rerulat (profilul de 83,3 e acum „high”).
