@@ -2,6 +2,10 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 47.2, after the source check of 3 December, the human check of 6 December and the full human adjudication of 8–9 December 2026.*
 
+## 2026-12-10 · Limitations rewritten with what actually happened during collection (no score changed)
+- 3-page pilot report §5 and full analysis §12: new “Access to sources” limitation. During collection the IGI website returned HTTP 502 for about 15 minutes (files retrieved on retry); the official INS TEMPO address did not respond (the database answered only on port 8077, values read by hand), which is why S6's licence and release lag are unknown; eight context sources refused automated access (403, 502, 503 or no answer) and feed no score.
+- The other limitations are now tied to Romania's figures: which unknowns come from which source, why the weights matter (indicators 77.5, 39.6, 24.4), who adjudicated the codes and what was not re-checked, and that sources change without notice (the IGI asylum sheet followed the full total only in July–August 2026). The pilot report stays at 3 pages.
+
 ## 2026-12-10 · Consultation on the choice of statistics stated (no score changed)
 - The six core statistics and the indicators were chosen in close consultation with the two University of Bucharest professors who also adjudicated the codes (Marian Necula, formerly at INS, and Viorel Mihăilă). Stated in the dimension card, the methodological rationale, the 3-page pilot report and the full analysis; the recommendation that an EGRISS or UNHCR statistician review the selection stays. PDFs rebuilt.
 

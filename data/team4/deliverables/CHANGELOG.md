@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 · Limitele rescrise cu ce s-a întâmplat la colectare (niciun scor schimbat)
+- Raportul pilot §5 și analiza completă §12: limită nouă, „Access to sources”. La colectare, site-ul IGI a dat HTTP 502 circa 15 minute (fișierele recuperate la reîncercare); adresa oficială INS TEMPO nu a răspuns (baza a mers doar pe portul 8077, valorile citite manual), de aceea licența și întârzierea S6 sunt necunoscute; opt surse de context au refuzat accesul automat (403, 502, 503 sau fără răspuns) și nu intră în scor.
+- Celelalte limite sunt legate acum de cifrele României: ce necunoscute vin din ce sursă, de ce contează ponderile (77,5, 39,6, 24,4), cine a adjudecat și ce nu s-a reverificat, și că sursele se schimbă fără anunț (foaia IGI de azil a urmat totalul doar în iulie–august 2026). Raportul pilot rămâne la 3 pagini.
+
 ## 2026-12-10 · Consultarea profesorilor la alegerea statisticilor, menționată (niciun scor schimbat)
 - Cele șase statistici și indicatorii au fost aleși în strânsă consultare cu cei doi profesori de la Universitatea din București care au adjudecat și codurile (Marian Necula, fost la INS, și Viorel Mihăilă). Menționat în fișă, justificare, raportul pilot de 3 pagini și analiza completă; recomandarea ca selecția să fie revizuită de un statistician EGRISS sau UNHCR rămâne. PDF-uri regenerate.
 
