@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-10 · Un singur pitch
+- `submission/Statonauts_Pitch.pdf` scos: pitch-ul e cel de 10 minute (`deck/pitch-10min/`), trimis ca un singur fișier, `submission/Statonauts_Pitch_interactive.html`.
+
 ## 2026-12-10 · Limite concrete: accesul la surse, reproductibilitatea, cine ar trebui să adnoteze (niciun scor schimbat)
 - Toate listele de limite au acum aceleași trei limite reale: (1) accesul la surse: IGI a răspuns HTTP 502, adresa oficială INS TEMPO nu a răspuns (valori citite manual pe portul 8077, de aici două coduri S6 necunoscute), opt surse de context au refuzat accesul automat; un acces eșuat nu e codat 0; (2) reproductibil, dar restrictiv: aceeași foaie dă mereu același scor, dar doar pentru un instantaneu codat manual; automatizarea pentru multe țări ar face codurile probabiliste, raportate cu rate de eroare; (3) adnotarea: ideal făcută sau verificată de specialiști UNHCR sau EGRISS.
 - Actualizate: fișa (scurtată în alte locuri ca să rămână pe o pagină, la același corp), justificarea, raportul pilot de 3 pagini, analiza completă §12, ghidul de replicare §E, README, pagina Analiză, fișa, analiza și ghidul în română, slide-ul de limite din pitch (plăcuțe noi „502” și „1 sheet”), textul și ghidul de vorbire. PDF-urile și PDF-ul pitch-ului regenerate.
