@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-10 · PDF-ul pitch-ului readus
+- `submission/Statonauts_Pitch.pdf` e din nou în folder (22 de slide-uri, cu slide-ul nou de limitări), lângă pitch-ul HTML dintr-un fișier.
+
 ## 2026-12-10 · Un singur pitch
 - `submission/Statonauts_Pitch.pdf` scos: pitch-ul e cel de 10 minute (`deck/pitch-10min/`), trimis ca un singur fișier, `submission/Statonauts_Pitch_interactive.html`.
 

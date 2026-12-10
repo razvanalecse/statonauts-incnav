@@ -2,6 +2,9 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 47.2, after the source check of 3 December, the human check of 6 December and the full human adjudication of 8–9 December 2026.*
 
+## 2026-12-10 · Pitch PDF restored
+- `submission/Statonauts_Pitch.pdf` is back (22 slides, with the new limitations slide), next to the one-file HTML pitch.
+
 ## 2026-12-10 · One pitch only
 - `submission/Statonauts_Pitch.pdf` removed: the pitch is the 10-minute deck (`deck/pitch-10min/`), sent as one file, `submission/Statonauts_Pitch_interactive.html`.
 
