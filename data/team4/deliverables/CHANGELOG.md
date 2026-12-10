@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 · Limite concrete: accesul la surse, reproductibilitatea, cine ar trebui să adnoteze (niciun scor schimbat)
+- Toate listele de limite au acum aceleași trei limite reale: (1) accesul la surse: IGI a răspuns HTTP 502, adresa oficială INS TEMPO nu a răspuns (valori citite manual pe portul 8077, de aici două coduri S6 necunoscute), opt surse de context au refuzat accesul automat; un acces eșuat nu e codat 0; (2) reproductibil, dar restrictiv: aceeași foaie dă mereu același scor, dar doar pentru un instantaneu codat manual; automatizarea pentru multe țări ar face codurile probabiliste, raportate cu rate de eroare; (3) adnotarea: ideal făcută sau verificată de specialiști UNHCR sau EGRISS.
+- Actualizate: fișa (scurtată în alte locuri ca să rămână pe o pagină, la același corp), justificarea, raportul pilot de 3 pagini, analiza completă §12, ghidul de replicare §E, README, pagina Analiză, fișa, analiza și ghidul în română, slide-ul de limite din pitch (plăcuțe noi „502” și „1 sheet”), textul și ghidul de vorbire. PDF-urile și PDF-ul pitch-ului regenerate.
+
 ## 2026-12-10 · Limitele rescrise cu ce s-a întâmplat la colectare (niciun scor schimbat)
 - Raportul pilot §5 și analiza completă §12: limită nouă, „Access to sources”. La colectare, site-ul IGI a dat HTTP 502 circa 15 minute (fișierele recuperate la reîncercare); adresa oficială INS TEMPO nu a răspuns (baza a mers doar pe portul 8077, valorile citite manual), de aceea licența și întârzierea S6 sunt necunoscute; opt surse de context au refuzat accesul automat (403, 502, 503 sau fără răspuns) și nu intră în scor.
 - Celelalte limite sunt legate acum de cifrele României: ce necunoscute vin din ce sursă, de ce contează ponderile (77,5, 39,6, 24,4), cine a adjudecat și ce nu s-a reverificat, și că sursele se schimbă fără anunț (foaia IGI de azil a urmat totalul doar în iulie–august 2026). Raportul pilot rămâne la 3 pagini.

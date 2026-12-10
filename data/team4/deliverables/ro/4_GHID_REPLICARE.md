@@ -216,6 +216,8 @@ Pentru că s-au rulat opt teste, corecția Holm se aplică întregii familii (H1
 
 Eurostat își revizuiește datele, deci valorile pot diferi de ale noastre după 24.11.2026. Unele site-uri naționale blochează accesul automat (403/502); notați fiecare eșec cu ora exactă și reîncercați din browser. Codurile parțiale și corectitudinea metadatelor cer judecată, deci folosiți doi codori și raportați κ.
 
+**Reproductibil, dar restrictiv.** Aceeași foaie de codare dă mereu același scor, pentru că regulile sunt deterministe și dovezile arhivate, dar doar pentru un instantaneu codat manual. Dacă automatizați codarea pentru multe țări sau actualizări dese (scraping, un model AI), codurile devin probabiliste: măsurați rata de eroare pe un eșantion codat de oameni și raportați-o cu scorul. Ideal, unul dintre coderi e specialist UNHCR sau de statistică oficială.
+
 Fluxul complet cu date brute a fost testat pe Windows 11 cu Python 3.12. Tot ce nu are nevoie de date brute rulează în CI pe Linux (Python 3.9 și 3.12, Node, Chromium) și a fost rulat și pe macOS (Python 3.9); vezi `RAPORT_REPRODUCTIBILITATE.md`. Fluxul nu a fost încă reprodus de o persoană din afara echipei.
 
 ## F. Glosar

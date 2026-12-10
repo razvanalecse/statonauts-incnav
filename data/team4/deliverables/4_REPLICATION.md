@@ -241,7 +241,9 @@ The method has been piloted only inside the EU (Romania, Bulgaria, Poland); outs
 Without an external reference, our internal checks give false alarms (pilot §7), so for D6 use UNHCR's own country figures, not the national series checked against itself. A full non-EU pilot is the next step; until then, these rows are design choices, not tested results.
 
 
-Eurostat revises its data, so values may differ from ours after 24.11.2026. Some national websites block automated access (403/502); log each failure with a timestamp and retry from a browser. Partial codes and the correctness of metadata need judgement, so use two coders and report κ.
+Eurostat revises its data, so values may differ from ours after 24.11.2026. Some national websites block automated access (403/502); log each failure with a timestamp and retry from a browser. Partial codes and the correctness of metadata need judgement, so use two coders and report κ; ideally one of them is a UNHCR or national-statistics specialist.
+
+**Reproducible, but restrictive.** The score is reproducible because the rules are deterministic and the evidence is archived: the same coding sheet always gives the same score. That holds for one snapshot coded by hand. If you automate the coding for many countries or frequent refreshes (scraping, an AI model), the codes become probabilistic: measure the error rate on a human-coded sample and report it with the score.
 
 The full pipeline with raw data was tested on Windows 11 with Python 3.12, and on 10 December 2026 it was rerun on Linux (Python 3.12) from a fresh clone with only the public data package (the institutions' PDFs were not downloaded; the pipeline reused their saved counts, as it says when it runs): `results.json`, the EDA and the ML outputs came out numerically identical to the committed ones. That rerun was AI-assisted (Claude), not done by a person outside the team. Everything that needs no raw data runs in CI on Linux (Python 3.9 and 3.12, Node, Chromium) and was also run on macOS (Python 3.9); see `REPRODUCIBILITY_REPORT.md`.
 
