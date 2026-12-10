@@ -17,7 +17,7 @@ We tested all three together rather than one, because a design is only useful if
 
 ## 2. Data sources and evidence
 
-**Period.** Evidence collected 24–30 November 2026, sources checked again on 3 December 2026, codes coded blind by two team members and their disagreements adjudicated at source on 8–9 December 2026 by two professors from the University of Bucharest (Marian Necula, formerly at INS, and Viorel Mihăilă). The result describes the system at that extraction date.
+**Period.** Evidence collected 24–30 November 2026, sources checked again on 3 December 2026, the codes re-coded blind by two team members, and their disagreements adjudicated at source on 8–9 December 2026 by two professors from the University of Bucharest (Marian Necula, formerly at INS, and Viorel Mihăilă). The result describes the system at that extraction date.
 
 **Coverage.** Only the national channels earn points:
 
@@ -67,11 +67,11 @@ An unpublished statistic scores 0 on every element, so the denominator is always
 
 **Easy to find:** the monthly IGI files, which are listed on data.gov.ro and linked from the IGI statistics page. **Hard to find:** decisions and the temporary-protection stock, which sit inside a PDF report, and the IGI statistics page, which is more than 3 clicks from the IGI home page. **Gaps:** pending cases are not published nationally at all, and there is no release calendar.
 
-The method itself was feasible: everything is public and needs no login, and one coder needed about 2.5–4 hours for a first coding of each country in the Bulgaria and Poland pilots; a second person then codes it blind and the differences are settled at source, which takes longer.
+The method itself was feasible: everything is public and needs no login, and one coder needed about 2.5–4 hours for a first coding of each country in the Bulgaria and Poland pilots. A second person then coded it blind and the differences were settled at source, which took longer.
 
 ## 5. Limitations and confidence
 
-- **Access to sources.** During collection (23–24 November 2026) the IGI website returned HTTP 502 for about 15 minutes (files retrieved on retry), and the official INS TEMPO address did not respond, so its values were read by hand at port 8077. Eight context sources refused automated access; none feeds the score. A failed access is never coded 0.
+- **Access to sources.** When the sources were first downloaded (23–24 November 2026), the IGI website returned HTTP 502 for about 15 minutes (files retrieved on retry), and the official INS TEMPO address did not respond, so its values were read by hand at port 8077. Eight context sources refused automated access; none feeds the score. A failed access is never coded 0.
 - **Unknown codes.** Six codes stay unknown: licence of S1 and S6, release lag of S2 and S6, coverage of S1 and S2. The two for S6 follow from the TEMPO problem; the other four, from releases that do not state them. At 0.5 they give 47.2; at 0 or 1, 42.1 or 55.4.
 - **Weights.** Romania's indicators are far apart (77.5, 39.6, 24.4), so the weights explain about 80% of the spread in the simulations (Sobol total index 0.81). We weight them equally, so that no question counts more because it has more components.
 - **Coding.** Codes were extracted with AI assistance, coded blind by two team members (κ 0.50, moderate) and their disagreements adjudicated at source by two University of Bucharest professors; codes on which the coders agreed were not re-checked from outside. Ideally the coding would be done or reviewed by UNHCR or EGRISS specialists.
