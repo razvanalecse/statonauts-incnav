@@ -2,6 +2,9 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 47.2, after the source check of 3 December, the human check of 6 December and the full human adjudication of 8–9 December 2026.*
 
+## 2026-12-10 · One pitch only
+- `submission/Statonauts_Pitch.pdf` removed: the pitch is the 10-minute deck (`deck/pitch-10min/`), sent as one file, `submission/Statonauts_Pitch_interactive.html`.
+
 ## 2026-12-10 · Bibliography; codebook brought up to v2.2 (no score changed)
 - New `6_BIBLIOGRAPHY.md` (Romanian: `ro/6_BIBLIOGRAFIE.md`), printed as `submission/Statonauts_Bibliography.pdf`: organiser materials, EGRISS standards, comparative indices, legal acts, statistical methods, and the data sources for Romania, the reference channels and Bulgaria and Poland. Only works cited in the documents are listed.
 - The Romanian codebook described method v1; it now matches the English one (v2.2, Romania 47.2). The English codebook's file paths, double-counting rule and task V size (108 items) corrected.
